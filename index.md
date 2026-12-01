@@ -810,6 +810,14 @@ E-Mail und Passwort eingeben (bei Signup zugeschickt).
 <img src="./image/strong/3.PNG" alt="StrongVPN Server-Auswahl" width="1000"/>
 
 #### ExpressVPN Installations-Tutorial
+
+<!-- YOUTUBE_TUTORIAL_DE_EXPRESSVPN_START -->
+<div style="position:relative;width:100%;padding-top:56.25%;margin:1rem 0;">
+  <iframe src="https://www.youtube-nocookie.com/embed/ThZNsY26sjg" title="ExpressVPN unter Windows 11 einrichten" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" style="position:absolute;inset:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+</div>
+<p><a href="https://youtu.be/ThZNsY26sjg">Auf YouTube ansehen: ExpressVPN unter Windows 11 einrichten</a></p>
+<!-- YOUTUBE_TUTORIAL_DE_EXPRESSVPN_END -->
+
 Premium-Setup – super saubere Apps.
 
 ##### Schritt 1: Kaufen & Aktivierungscode holen
