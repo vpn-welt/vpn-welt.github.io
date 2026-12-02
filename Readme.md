@@ -791,6 +791,14 @@ Damit hast du eine praktische Checkliste, um Verbindungsabbrüche systematisch z
 Diese Schritt-für-Schritt-Tutorials führen dich durch Download, Installation und Verbindung auf gängigen Geräten. Wir zeigen Windows/Mac-Beispiele, aber der Prozess ist für Android/iOS/Linux ähnlich – einfach aus dem offiziellen App-Store oder der Website laden. Links sind unsere exklusiven Affiliate-Links für die besten Deals.
 
 #### StrongVPN Installations-Tutorial
+
+<!-- YOUTUBE_TUTORIAL_DE_STRONGVPN_START -->
+<div style="position:relative;width:100%;padding-top:56.25%;margin:1rem 0;">
+  <iframe src="https://www.youtube-nocookie.com/embed/Ibquh-8ZgsI" title="StrongVPN unter Windows 11 einrichten" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" style="position:absolute;inset:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+</div>
+<p><a href="https://youtu.be/Ibquh-8ZgsI">Auf YouTube ansehen: StrongVPN unter Windows 11 einrichten</a></p>
+<!-- YOUTUBE_TUTORIAL_DE_STRONGVPN_END -->
+
 Nach Kauf über unseren Link loggst du dich ins Account-Dashboard ein, um herunterzuladen.
 
 ##### Schritt 1: Vom offiziellen Site herunterladen
@@ -838,6 +846,14 @@ Großen Power-Button klicken – default „Smart Location“ (schnellste). Grü
 <img src="./image/exp/7.PNG" alt="ExpressVPN Connected" width="1000"/>
 
 #### Surfshark Installations-Tutorial
+
+<!-- YOUTUBE_TUTORIAL_DE_SURFSHARK_START -->
+<div style="position:relative;width:100%;padding-top:56.25%;margin:1rem 0;">
+  <iframe src="https://www.youtube-nocookie.com/embed/WWPXmv04ArQ" title="Surfshark unter Windows 11 einrichten" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" style="position:absolute;inset:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+</div>
+<p><a href="https://youtu.be/WWPXmv04ArQ">Auf YouTube ansehen: Surfshark unter Windows 11 einrichten</a></p>
+<!-- YOUTUBE_TUTORIAL_DE_SURFSHARK_END -->
+
 Unbegrenzte Geräte – Familien-Favorit.
 
 ##### Schritt 1: Herunterladen & Installieren
@@ -854,6 +870,14 @@ App öffnen → E-Mail & Passwort vom Signup eingeben.
 <img src="./image/surfshark/7.png" alt="Surfshark Connected" width="1000"/>
 
 #### FlowVPN Installations-Tutorial
+
+<!-- YOUTUBE_TUTORIAL_DE_FLOWVPN_START -->
+<div style="position:relative;width:100%;padding-top:56.25%;margin:1rem 0;">
+  <iframe src="https://www.youtube-nocookie.com/embed/PoIw8QTp5T8" title="FlowVPN unter Windows 11 einrichten" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" style="position:absolute;inset:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+</div>
+<p><a href="https://youtu.be/PoIw8QTp5T8">Auf YouTube ansehen: FlowVPN unter Windows 11 einrichten</a></p>
+<!-- YOUTUBE_TUTORIAL_DE_FLOWVPN_END -->
+
 Super für 3-Tage-Test.
 
 ##### Schritt 1: Herunterladen
