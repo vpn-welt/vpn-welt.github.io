@@ -37,6 +37,8 @@ Besteht StrongVPN den persönlichen Netzwechsel-, Mediathek- und Gerätestest, i
 
 Ein VPN ändert IP und Route. Es ersetzt weder ein gültiges Konto noch lokale Zahlungsbedingungen oder Senderechte. Mediatheken und Apps müssen deshalb innerhalb der Erstattungsfrist im eigenen Setup geprüft werden.
 
+**ARD Mediathek im Ausland: erst die konkrete Sendung prüfen.** Wenn ein anderes Video läuft, aber die gewünschte Sendung nicht, ist ein allgemeines Verbindungsproblem weniger wahrscheinlich. Laut [ARD-Hilfe](https://hilfe.ard.de/mediathek/verfuegbarkeit-und-verweildauer-mt/abruf-von-sendungen-im-ausland/) können Auslandsrechte je nach Sendung fehlen; eine Anmeldung ändert daran nichts. Prüfe im selben Netz und auf demselben Gerät erst einen Beitrag auf Abruf und dann den gewünschten Livestream. Dafür musst du noch kein VPN-Abo abschließen.
+
 ## Preis, Laufzeit und Verlängerung
 
 Für die Umrechnung verwenden wir 1 USD ≈ 0,86 EUR. Steuer, Wechselkurs und Aktionsseite können den Endbetrag verändern; maßgeblich ist der Checkout.
